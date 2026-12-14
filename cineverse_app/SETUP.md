@@ -2,7 +2,7 @@
 
 ## API Key Configuration
 
-**Your TMDB API Key:** `your_tmdb_api_key`
+You need your own TMDB API key. Get one at https://www.themoviedb.org/settings/api
 
 ### To Run Locally:
 
@@ -13,9 +13,7 @@
    ```
 3. Run: `flutter pub get && flutter run`
 
-### For GitHub (API Key Masked):
-The project is already set up with a placeholder. Push as-is.
-Anyone cloning needs their own TMDB API key.
+Do not commit your real key to the repository.
 
 ## Quick Commands
 
